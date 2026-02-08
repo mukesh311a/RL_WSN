@@ -1,0 +1,7 @@
+Comparison,Metric,P-Value,Significant
+RL vs Direct,PDR,2.873456605047513e-12,True
+RL vs Direct,Lifetime,,False
+RL vs LEACH,PDR,8.276670668909866e-12,True
+RL vs LEACH,Lifetime,0.01236415688353481,True
+RL vs PEGASIS,PDR,4.563432537954189e-13,True
+RL vs PEGASIS,Lifetime,6.610894720124022e-07,True
